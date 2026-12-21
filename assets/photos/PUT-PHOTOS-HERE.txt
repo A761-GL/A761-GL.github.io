@@ -1,0 +1,1 @@
+Copy your original photographs into this folder, then list them in photos.js.

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://A761-GL.github.io/sitemap.xml
