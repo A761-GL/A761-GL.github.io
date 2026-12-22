@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://A761-GL.github.io/sitemap.xml
+
+Sitemap: https://adityagupta.dpdns.org/sitemap.xml
